@@ -1,0 +1,17 @@
+Query Word,Rank,CBOW Neighbour,CBOW Similarity,SG Neighbour,SG Similarity
+research,1,faculty,0.9997,also,0.8574
+research,2,industry,0.9997,faculty,0.8547
+research,3,india,0.9997,members,0.8436
+research,4,would,0.9997,industry,0.8418
+research,5,case,0.9997,drdo,0.8379
+student,1,academic,0.9994,following,0.9804
+student,2,semester,0.9993,permissible,0.979
+student,3,maximum,0.9991,summer,0.9788
+student,4,registration,0.9991,considered,0.9779
+student,5,may,0.9991,allowed,0.9775
+phd,1,programs,0.9981,mtech,0.9933
+phd,2,course,0.9981,tech,0.9758
+phd,3,number,0.9975,curriculum,0.9729
+phd,4,programme,0.9975,double,0.9703
+phd,5,year,0.9974,linked,0.9688
+exam,1,['exam' not in vocabulary],0.0,['exam' not in vocabulary],0.0

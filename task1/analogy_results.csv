@@ -1,0 +1,11 @@
+Analogy,Model,Rank,Answer,Similarity
+professor:research::student:?,CBOW,1,academic,0.9985
+professor:research::student:?,CBOW,2,registration,0.9984
+professor:research::student:?,CBOW,3,may,0.9983
+professor:research::student:?,CBOW,4,maximum,0.9983
+professor:research::student:?,CBOW,5,shall,0.9982
+professor:research::student:?,Skip-gram,1,proposal,0.8615
+professor:research::student:?,Skip-gram,2,completion,0.8328
+professor:research::student:?,Skip-gram,3,annual,0.8188
+professor:research::student:?,Skip-gram,4,produce,0.8178
+professor:research::student:?,Skip-gram,5,iitj,0.8156

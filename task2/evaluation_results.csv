@@ -1,0 +1,4 @@
+model,total_generated,unique,novelty_rate,diversity,avg_name_length
+vanilla_rnn,200,200,96.0,1.0,6.66
+blstm,200,199,100.0,0.995,9.45
+attention_rnn,200,198,94.5,0.99,6.07

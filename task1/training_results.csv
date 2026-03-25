@@ -1,0 +1,9 @@
+Model Name,Architecture,Embedding Dim,Window Size,Neg Samples,Min Count,Epochs,Vocab Size,Train Time (s)
+CBOW_base,CBOW,100,5,5,2,10,2463,0.12
+CBOW_large_dim,CBOW,200,5,5,2,10,2463,0.15
+CBOW_large_win,CBOW,100,10,5,2,10,2463,0.12
+CBOW_more_neg,CBOW,100,5,10,2,10,2463,0.15
+SG_base,Skip-gram,100,5,5,2,10,2463,0.34
+SG_large_dim,Skip-gram,200,5,5,2,10,2463,0.45
+SG_large_win,Skip-gram,100,10,5,2,10,2463,0.58
+SG_more_neg,Skip-gram,100,5,10,2,10,2463,0.6
